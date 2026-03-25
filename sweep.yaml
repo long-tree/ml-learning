@@ -1,0 +1,30 @@
+method: random
+metric:
+  name: val/accuracy
+  goal: maximize
+
+parameters:
+  config_name:
+    values: ["sweep"]
+  device_mode:
+    values: ["cuda"]
+  batch_size:
+    values: [64, 128, 256, 512]
+  hidden_size:
+    values: [64, 128, 256, 512]
+  learning_rate:
+    values: [0.0003, 0.001, 0.003, 0.01]
+  num_epochs:
+    values: [10, 20, 30]
+  dropout:
+    values: [0.0, 0.1, 0.2, 0.3]
+  num_workers:
+    values: [0, 1, 2, 4]
+  prefetch_factor:
+    values: [1, 2, 4]
+  use_pin_memory:
+    values: [true, false]
+  use_non_blocking:
+    values: [true, false]
+  use_cudnn_benchmark:
+    values: [true, false]
