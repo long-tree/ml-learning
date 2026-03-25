@@ -8,7 +8,7 @@ parameters:
   config_name:
     values: ["sweep"]
   device_mode:
-    values: ["cuda"]
+    values: ["cpu"]
   batch_size:
     values: [64, 128, 256, 512]
   hidden_size:
